@@ -5,7 +5,7 @@ Goal: Design and produce an Linux-based handheld gamestation.
 ## Roadmap
 **Set up**
 - [ ] Create the folder structure.
-- [ ] Choose e-cad software.
+- [x] Choose e-cad software.
 - [ ] Create the e-cad project.
 - [ ] Choose development enviornment.
 - [ ] Create the software project.

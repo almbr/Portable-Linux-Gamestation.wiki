@@ -1,6 +1,6 @@
 Start date: 2018-06-23
 
-Goal: Design and produce an Linux-based handheld gamestation.
+Goal: Design and produce a Linux-based handheld gamestation.
 
 ## Roadmap
 **Set up**

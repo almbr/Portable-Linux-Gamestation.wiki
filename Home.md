@@ -11,7 +11,8 @@ Goal: Design and produce a Linux-based handheld gamestation.
 - [ ] Create the software project.
 
 **Identify critical components**
-- [ ] Choose microcontroller.
+- [X] Choose microcontroller.
+[OSD3358-512M-BSM ](https://www.mouser.se/ProductDetail/?qs=EU6FO9ffTwcMv%252bJ9U2q9dQ%3d%3d)
 - [ ] Choose LCD.
 - [ ] Choose controller method.
 - [ ] Choose battery.

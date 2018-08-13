@@ -18,8 +18,8 @@ Goal: Design and produce a Linux-based handheld gamestation.
 - [ ] Choose battery.
 - [ ] Choose power controller.
 - [ ] Choose audio.
-- [ ] Choose Wifi module.
-- [ ] Choose memory method.
+- [X] Choose memory method.
+SD-Card + [Flash Memory](https://www.mouser.se/ProductDetail/Toshiba-Memory/TH58NVG4S0HTA20?qs=sGAEpiMZZMsIA2dzklOPM6KM7QbR4pvuNcNd%252bzCrvaT3xmSaeWDYkQ%3d%3d)
 
 **Design phase**
 - [ ] Create component symbols.
@@ -29,7 +29,6 @@ Goal: Design and produce a Linux-based handheld gamestation.
 - [ ] Design the display circuit.
 - [ ] Design the controller circuit.
 - [ ] Design the audio circuit.
-- [ ] Design the Wifi circuit.
 - [ ] Design the memory circuit.
 - [ ] Design the circuit board.
 

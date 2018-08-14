@@ -13,7 +13,7 @@ Goal: Design and produce a Linux-based handheld gamestation.
 **Identify critical components**
 - [X] Choose microcontroller.
 [OSD3358-512M-BSM ](https://www.mouser.se/ProductDetail/?qs=EU6FO9ffTwcMv%252bJ9U2q9dQ%3d%3d)
-- [X] Choose LCD. [Midas MCT050TC12W800480LML](http://se.farnell.com/midas/mct050tc12w800480lml/display-lcd-tft-5-800x480-landscape/dp/2664764?ost=2664764&aka_re=1&ddkey=http%3Ase-SE%2FElement14_Sweden%2Fsearch)
+- [X] Choose LCD. [Midas MCT050TC12W800480LML](http://se.farnell.com/midas/mct050tc12w800480lml/display-lcd-tft-5-800x480-landscape/dp/2664764?ost=2664764&aka_re=1&ddkey=http%3Ase-SE%2FElement14_Sweden%2Fsearch) [(FPC-kontakt)](http://se.farnell.com/amp-te-connectivity/4-1734592-0/connector-ffc-fpc-0-5mm-40way/dp/1816399?ost=1816399&ddkey=http%3Ase-SE%2FElement14_Sweden%2Fsearch)
 - [X] Choose controller method. Playstation-like. Tactile buttons + [joystick](https://www.mouser.se/ProductDetail/Adafruit/3103?qs=sGAEpiMZZMu3xu3GWjvQiNYGelyCK9VRtps0yT1eiSg%3d) [(FPC-kontakt)](http://se.farnell.com/amphenol-icc-fci/sfv4r-1ste9hlf/fpc-ffc-0-5mm-r-a-bottom-4way/dp/1888036?st=fpc)
 - [ ] Choose battery.
 - [X] Choose power controller. Not needed as the OSD3358 has an internal Li-Ion battery circuit.

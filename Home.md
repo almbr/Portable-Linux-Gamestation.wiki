@@ -17,7 +17,7 @@ Goal: Design and produce a Linux-based handheld gamestation.
 - [X] Choose controller method. Playstation-like. Tactile buttons + [joystick](https://www.mouser.se/ProductDetail/Adafruit/3103?qs=sGAEpiMZZMu3xu3GWjvQiNYGelyCK9VRtps0yT1eiSg%3d)
 - [ ] Choose battery.
 - [X] Choose power controller. Not needed as the OSD3358 has an internal Li-Ion battery circuit.
-- [ ] Choose audio. [Screw Mount](http://se.farnell.com/pro-signal/abs-233-rc/speaker-0-5w-7khz-8-ohm/dp/2759912) or [Surface Mount](http://se.farnell.com/pro-signal/abs-243-rc/speaker-0-5w-20khz-8-ohm/dp/2783052) speaker
+- [ ] Choose audio. [Screw Mount](http://se.farnell.com/pro-signal/abs-233-rc/speaker-0-5w-7khz-8-ohm/dp/2759912) or [Surface Mount](http://se.farnell.com/pro-signal/abs-243-rc/speaker-0-5w-20khz-8-ohm/dp/2783052) speaker with [amplifier](http://se.farnell.com/on-semiconductor/ncp2890dmr2g/audio-amp-class-ab-1-08w-msop/dp/2464740)
 - [X] Choose memory method.
 SD-Card + [Flash Memory](https://www.mouser.se/ProductDetail/Toshiba-Memory/TH58NVG4S0HTA20?qs=sGAEpiMZZMsIA2dzklOPM6KM7QbR4pvuNcNd%252bzCrvaT3xmSaeWDYkQ%3d%3d)
 

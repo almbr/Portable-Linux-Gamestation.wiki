@@ -21,9 +21,13 @@ Goal: Design and produce a Linux-based handheld gamestation.
 - [X] Choose memory method.
 SD-Card ([push-pull](http://se.farnell.com/molex/47309-2651/connector-micro-sd-header-smt/dp/1568092), [bar](http://se.farnell.com/molex/504528-0892/micro-sd-card-8pos-smt/dp/2524057) or [push-push](http://se.farnell.com/te-connectivity/2174803-2/micro-sim-conn-push-pull-6pos/dp/2778491)) + [Flash Memory](https://www.mouser.se/ProductDetail/Toshiba-Memory/TH58NVG4S0HTA20?qs=sGAEpiMZZMsIA2dzklOPM6KM7QbR4pvuNcNd%252bzCrvaT3xmSaeWDYkQ%3d%3d)
 
-**Design phase**
+**Design preparation**
+- [ ] Identify minor components.
+- [ ] Create a BOM.
 - [ ] Create component symbols.
 - [ ] Create component footprints.
+
+**Design**
 - [ ] Design the MCU circuit.
 - [ ] Design the power circuit.
 - [ ] Design the display circuit.

@@ -14,6 +14,7 @@ Goal: Design and produce a Linux-based handheld gamestation.
 - [X] Choose microcontroller.
 [OSD3358-512M-BSM ](https://www.mouser.se/ProductDetail/?qs=EU6FO9ffTwcMv%252bJ9U2q9dQ%3d%3d)
 - [X] Choose LCD. [Midas MCT050TC12W800480LML](http://se.farnell.com/midas/mct050tc12w800480lml/display-lcd-tft-5-800x480-landscape/dp/2664764?ost=2664764&aka_re=1&ddkey=http%3Ase-SE%2FElement14_Sweden%2Fsearch) [(FPC-connector)](http://se.farnell.com/amp-te-connectivity/4-1734592-0/connector-ffc-fpc-0-5mm-40way/dp/1816399?ost=1816399&ddkey=http%3Ase-SE%2FElement14_Sweden%2Fsearch)
+- [ ] Choose LCD backlight driver
 - [X] Choose controller method. PSP-like. Tactile buttons + [joystick](https://www.mouser.se/ProductDetail/Adafruit/3103?qs=sGAEpiMZZMu3xu3GWjvQiNYGelyCK9VRtps0yT1eiSg%3d) [(FPC-connector)](http://se.farnell.com/amphenol-icc-fci/sfv4r-1ste9hlf/fpc-ffc-0-5mm-r-a-bottom-4way/dp/1888036?st=fpc)
 - [ ] Choose battery. [Electrokit-battery?](https://www.electrokit.com/produkt/batteri-lipo-3-7v-7000mah/) with [JST PH 2.0mm](https://se.farnell.com/jst-japan-solderless-terminals/b2b-ph-sm4-tb-lf-sn/connector-header-smt-2mm-2way/dp/9492534?st=JST%20PH%202.0mm) connector
 - [X] Choose power controller. Not needed as the OSD3358 has an internal Li-Ion battery circuit.

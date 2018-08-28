@@ -28,15 +28,31 @@ SD-Card ([push-pull](http://se.farnell.com/molex/47309-2651/connector-micro-sd-h
 - [ ] Create component symbols.
 - [ ] Create component footprints.
 
-**Design**
+**Schematic design**
 - [ ] Design the MCU circuit.
-     - [ ] This is an indent.
+     - [ ] Make MCU symbol/footprint.
 - [ ] Design the power circuit.
+     - [ ] Understand MCU power circuit.
 - [ ] Design the display circuit.
+     - [ ] Make LED driver symbol/footprint.
+     - [ ] Make LCD symbol/footprint.
+     - [ ] Design LED driver circuit.
+     - [ ] Design LCD circuit.
 - [ ] Design the controller circuit.
+     - [ ] Make button symbol/footprint.
+     - [ ] Make joystick symbol/footprint.
+     - [ ] Design button circuit.
+     - [ ] Design joystick circuit.
 - [ ] Design the audio circuit.
+     - [ ] Make DAC symbol/footprint.
+     - [ ] Make amplifier symbol/footprint.
+     - [ ] Design amplifier circuit.
+     - [ ] Design audio circuit.
 - [ ] Design the memory circuit.
-- [ ] Design the circuit board.
+     - [ ] Make SD-card holder symbol/footprint.
+     - [ ] Make flash symbol/footprint.
+     - [ ] Design memory circuit.
 
+**PCB Design**
 
-
+**Software**

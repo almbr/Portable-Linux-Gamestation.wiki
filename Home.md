@@ -40,6 +40,7 @@ SD-Card ([push-pull](http://se.farnell.com/molex/47309-2651/connector-micro-sd-h
 - [ ] Design the audio circuit.
      - [ ] Make DAC symbol/footprint.
      - [ ] Make amplifier symbol/footprint.
+     - [ ] Make speaker symbol/footprint.
      - [ ] Design amplifier circuit.
      - [ ] Design audio circuit.
 - [ ] Design the memory circuit.

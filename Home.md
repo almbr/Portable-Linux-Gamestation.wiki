@@ -30,6 +30,7 @@ SD-Card ([push-pull](http://se.farnell.com/molex/47309-2651/connector-micro-sd-h
 
 **Design**
 - [ ] Design the MCU circuit.
+     - [ ] This is an indent.
 - [ ] Design the power circuit.
 - [ ] Design the display circuit.
 - [ ] Design the controller circuit.

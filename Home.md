@@ -16,7 +16,7 @@ Goal: Design and produce a Linux-based handheld gamestation.
 - [X] Choose LCD. [Midas MCT050TC12W800480LML](http://se.farnell.com/midas/mct050tc12w800480lml/display-lcd-tft-5-800x480-landscape/dp/2664764?ost=2664764&aka_re=1&ddkey=http%3Ase-SE%2FElement14_Sweden%2Fsearch) [(FPC-connector)](http://se.farnell.com/amp-te-connectivity/4-1734592-0/connector-ffc-fpc-0-5mm-40way/dp/1816399?ost=1816399&ddkey=http%3Ase-SE%2FElement14_Sweden%2Fsearch)
 - [X] Choose LCD backlight driver [MIC2287CYD5](https://se.farnell.com/microchip/mic2287cyd5-tr/pwm-wled-driver-1-2mhz-sot23-5/dp/2509928)
 - [X] Choose controller method. PSP-like. Tactile buttons + [joystick](https://www.mouser.se/ProductDetail/Adafruit/3103?qs=sGAEpiMZZMu3xu3GWjvQiNYGelyCK9VRtps0yT1eiSg%3d) [(FPC-connector)](http://se.farnell.com/amphenol-icc-fci/sfv4r-1ste9hlf/fpc-ffc-0-5mm-r-a-bottom-4way/dp/1888036?st=fpc)
-- [ ] Choose battery. [Electrokit-battery?](https://www.electrokit.com/produkt/batteri-lipo-3-7v-7000mah/) with [JST PH 2.0mm](https://se.farnell.com/jst-japan-solderless-terminals/b2b-ph-sm4-tb-lf-sn/connector-header-smt-2mm-2way/dp/9492534?st=JST%20PH%202.0mm) connector
+- [X] Choose battery. 2x cylindrical lithium batteries.
 - [X] Choose power controller. Not needed as the OSD3358 has an internal Li-Ion battery circuit.
 - [X] Choose audio. [Speaker](http://se.farnell.com/pro-signal/abs-233-rc/speaker-0-5w-7khz-8-ohm/dp/2759912) using [i2s codec](http://www.ti.com/lit/ds/symlink/tlv320aic3100.pdf) with integrated mono amplifier. [3-pole 3mm jack](https://se.farnell.com/lumberg/1501-04/socket-2-5mm-jack-chassis/dp/1216977?st=audio%20connector%20pcb) 
 - [X] Choose memory method.
@@ -49,9 +49,10 @@ SD-Card ([push-pull](http://se.farnell.com/molex/47309-2651/connector-micro-sd-h
 - [ ] Design the audio circuit.
      - [ ] Make DAC symbol/footprint.
      - [ ] Make amplifier symbol/footprint.
-     - [ ] Make speaker symbol/footprint.
+     - [ ] Make speaker symbol/footprint. [JST PH 2.0mm](https://se.farnell.com/jst-japan-solderless-terminals/b2b-ph-sm4-tb-lf-sn/connector-header-smt-2mm-2way/dp/9492534?st=JST%20PH%202.0mm) connector.
      - [ ] Design amplifier circuit.
-     - [ ] Design audio circuit.
+     - [ ] Design audio circuit. 
+
 - [ ] Design the memory circuit.
      - [ ] Make SD-card holder symbol/footprint.
      - [ ] Make flash symbol/footprint.

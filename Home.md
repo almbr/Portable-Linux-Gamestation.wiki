@@ -24,7 +24,7 @@ SD-Card ([push-pull](http://se.farnell.com/molex/47309-2651/connector-micro-sd-h
 
 **Schematic design**
 - [ ] Design the MCU circuit.
-     - [ ] Make MCU symbol/footprint.
+     - [X] Make MCU symbol/footprint.
 - [ ] Design the power circuit.
      - [ ] Understand MCU power circuit.
 - [ ] Design the display circuit.

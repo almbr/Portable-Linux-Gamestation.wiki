@@ -27,7 +27,7 @@ SD-Card ([push-pull](http://se.farnell.com/molex/47309-2651/connector-micro-sd-h
      - [X] Make MCU symbol/footprint.
      - [ ] Design boot circuit.
 - [ ] Design the power circuit.
-     - [ ] Understand MCU power circuit.
+     - [X] Understand MCU power circuit.
      - [ ] Design clamping circuit between VDDSHV and SYS_VDD.
 - [ ] Design connectors.
      - [ ] Make USB connector symbol/footprint.
